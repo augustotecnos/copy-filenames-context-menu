@@ -1,0 +1,9 @@
+# Artefatos de build
+build/
+dist/
+src/**/bin/
+src/**/obj/
+
+# Certificado/chave privada de DEV — nunca versionar
+*.pfx
+*.cer
